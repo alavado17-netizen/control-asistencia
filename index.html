@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21407A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Control">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Control de Asistencia · Sermeind</title>
+<style>
+  html,body{margin:0;height:100%;background:#152B55;overflow:hidden}
+  iframe{border:0;width:100%;height:100%;display:block}
+  #cargando{position:fixed;inset:0;display:grid;place-items:center;color:#C9D4EC;font:600 16px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div id="cargando">Cargando Control de Asistencia…</div>
+<iframe id="app" title="Control de Asistencia" allow="clipboard-write; fullscreen" allowfullscreen></iframe>
+<script>
+  // Portal de Control de Asistencia: abre la aplicación de Google Apps Script sin el aviso de Google.
+  var APP='https://script.google.com/macros/s/AKfycbzTcCznApJUUFTjIkdqhg6fnXG0HeV6AWgxw7mubZGNtxHBGlPX0D6lI9YbQPvYvL4i/exec';
+  var f=document.getElementById('app');
+  f.onload=function(){var c=document.getElementById('cargando'); if(c) c.remove();};
+  f.src=APP+'?v=control';
+</script>
+</body>
+</html>
